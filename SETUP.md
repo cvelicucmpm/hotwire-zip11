@@ -67,7 +67,7 @@ mkdir -p ~/projects/hotwire-communications && cd ~/projects/hotwire-communicatio
 gh repo clone cvelicucmpm/hotwire-zip11 zip11
 ```
 
-The other projects are cloned the same way. The SETUP.md in any of the private repos has a loop that clones them all.
+The other projects are cloned the same way. The SETUP.md in any of the private repos has a script (`sync-all.sh`) that clones them all and keeps them up to date.
 
 ### 5. The everyday routine
 
